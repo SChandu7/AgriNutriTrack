@@ -81,3 +81,11 @@ Push your branch and create a Pull Request to the main branch.
 
 ## 📄 License
 This project is licensed under the MIT License. See the LICENSE file for details.
+
+---
+
+## Contact
+
+If you have any questions or suggestions regarding the Coffee app, feel free to contact us at kingchandus143@gmail.com 
+
+---
